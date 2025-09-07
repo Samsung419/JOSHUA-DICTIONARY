@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dictionary App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Landing Section -->
+  <section class="landing">
+    <div class="overlay"></div>
+    <div class="landing-content">
+      <h1>📖 Welcome to My Dictionary</h1>
+      <p>Search any English word to find its meaning, pronunciation, and examples.</p>
+      <button onclick="enterApp()">Start Searching</button>
+    </div>
+  </section>
+
+  <!-- App Section -->
+  <section class="app hidden" id="appSection">
+    <div class="overlay"></div>
+    <div class="container">
+      <h1>Dictionary App</h1>
+      <div class="search-box">
+        <input type="text" id="wordInput" placeholder="Enter a word...">
+        <button onclick="searchWord()">Search</button>
+      </div>
+      <div id="result" class="result-box"></div>
+
+      <!-- Dark Mode Toggle -->
+      <button class="dark-toggle" onclick="toggleDarkMode()">🌙 Toggle Dark Mode</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
